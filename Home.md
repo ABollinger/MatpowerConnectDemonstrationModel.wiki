@@ -15,6 +15,7 @@ In getting started with the MatpowerConnect extension, readers should start by d
 ## Configuring your installation: 
 Two steps must be taken to allow the downloaded pieces of software to communicate with one another:
 1. Place the downloaded _matpower<version-number>_ directory inside the _mfiles_ directory of the demonstration model.  The _mfiles _folder contains the Octave/Matlab code for running the power flow analysis.
+
 1. If using Windows, add GNU Octave to your system path (_Start - Control panel - System - Advanced system settings - Environment variables - Path_)
 
 ## Understanding the demonstration model:
