@@ -2,6 +2,7 @@
 
 ## Downloading the software: 
 In getting started with the MatpowerConnect extension, readers should start by downloading and installing the following software:
+
 1. MatpowerConnect demonstration model: downloadable from https://github.com/ABollinger/MatpowerConnectDemonstrationModel
 
 1. Netlogo 5.x: downloadable from https://ccl.northwestern.edu/netlogo/
@@ -14,12 +15,15 @@ In getting started with the MatpowerConnect extension, readers should start by d
 
 ## Configuring your installation: 
 Two steps must be taken to allow the downloaded pieces of software to communicate with one another:
+
 1. Place the downloaded _matpower<version-number>_ directory inside the _mfiles_ directory of the demonstration model.  The _mfiles _folder contains the Octave/Matlab code for running the power flow analysis.
 
 1. If using Windows, add GNU Octave to your system path (_Start - Control panel - System - Advanced system settings - Environment variables - Path_)
 
 ## Understanding the demonstration model:
-The MatpowerConnect demonstration model can be launched by double-clicking the **runMatpowerConnect-DemoModel1.bat** (Windows) or **runMatpowerConnect-DemoModel1.sh **(Linux) file.  This is a small script that starts the extension and opens Demonstration model 1 in Netlogo.  The code of the demonstration model uses sensible variable names and is heavily commented in order to facilitate understanding on the part of the user.  The interactions of the demonstration model with the MatpowerConnect extension are primarily defined in two places in the code of the demonstration model.  The first is via the **extensions[matpowerconnect]** tag at the top of the model code.  The second is via the **matpowerconnect:octaverun **command, which is the key point of interaction between the Netlogo Model and Matpower. This command is preceded by an input variable and followed by an output variables, as can be seen in the **run-matpower **procedure of the demonstration model, specifically the line **set matpower-output-list matpowerconnect:octaverun matpower-input-list**.  This line of code passes the technical configuration of the power system (represented here by the variable **matpower-input-list**) to the extension and accepts back the calculated power flow values (represented by the variable **matpower-output-list**).  
+The MatpowerConnect demonstration model can be launched by double-clicking the **runMatpowerConnect-DemoModel1.bat** (Windows) or **runMatpowerConnect-DemoModel1.sh **(Linux) file.  This is a small script that starts the extension and opens Demonstration model 1 in Netlogo.  The code of the demonstration model uses sensible variable names and is heavily commented in order to facilitate understanding on the part of the user.  The interactions of the demonstration model with the MatpowerConnect extension are primarily defined in two places in the code of the demonstration model.  The first is via the **extensions[matpowerconnect]** tag at the top of the model code.  
+
+The second is via the **matpowerconnect:octaverun **command, which is the key point of interaction between the Netlogo Model and Matpower. This command is preceded by an input variable and followed by an output variables, as can be seen in the **run-matpower **procedure of the demonstration model, specifically the line **set matpower-output-list matpowerconnect:octaverun matpower-input-list**.  This line of code passes the technical configuration of the power system (represented here by the variable **matpower-input-list**) to the extension and accepts back the calculated power flow values (represented by the variable **matpower-output-list**).  
 
 The input variable to the extension takes the form of a Netlogo list containing three sublists.  These lists utilize the standard PTI Load Flow Data Format, described at http://www.ee.washington.edu/research/pstca/formats/pti.txt, for representing the technical composition of an electric power system.  The first of these sublists defines the properties of the buses in the electricity network, the second describes the properties of generators in the network, and the third describes the properties of power lines and transformers in the network.  
 
