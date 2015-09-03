@@ -3,9 +3,13 @@
 ## Downloading the software: 
 In getting started with the MatpowerConnect extension, readers should start by downloading and installing the following software:
 1. MatpowerConnect demonstration model: downloadable from https://github.com/ABollinger/MatpowerConnectDemonstrationModel
+
 1. Netlogo 5.x: downloadable from https://ccl.northwestern.edu/netlogo/
+
 1. Matpower: downloadable from http://www.pserc.cornell.edu//matpower/ (the extension has been tested with Matpower version 4.0b4).
+
 1. GNU Octave v3.6.1: downloadable from http://wiki.octave.org/Main_Page
+
 1. Oracle Java: In case this is not already installed on your system, it can be downloaded from https://www.java.com/en/
 
 ## Configuring your installation: 
